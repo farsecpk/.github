@@ -3,12 +3,17 @@
 Security-first IT, AI automation and cybersecurity for businesses in Pakistan, the Gulf and worldwide.
 Website: **[farsec.com.pk](https://farsec.com.pk)**
 
-## Free, browser-only tools (open source)
+## Free tools (open source)
 
 | Tool | What it does | Live version |
 |---|---|---|
 | [scam-checker](https://github.com/farsecpk/scam-checker) | Flags scam SMS, WhatsApp and email messages (parcel, bank-block, BISP, e-challan, lucky-draw, WhatsApp-code scams). Nothing leaves the browser. | [FarSec Scam Checker](https://farsec.com.pk/scam-checker.html) |
 | [ai-chatbot-security-check](https://github.com/farsecpk/ai-chatbot-security-check) | 14-question self-check for AI chatbots and agents, mapped to the OWASP Top 10 for LLM Applications. | [FarSec AI Chatbot Security Check](https://farsec.com.pk/ai-chatbot-security-check.html) |
+| [security-score](https://github.com/farsecpk/security-score) | 12 quick questions give a business a cyber security score and its top priorities (multi-factor login, backups, invoice fraud, ransomware). | [FarSec 2-Minute Security Score](https://farsec.com.pk/security-score.html) |
+| [compliance-finder](https://github.com/farsecpk/compliance-finder) | 4 questions show which rules apply: SBP Cyber Shield, PTA CTDISR-2025, GDPR, PCI DSS, ISO 27001, SOC 2. | [FarSec Compliance Finder](https://farsec.com.pk/compliance-finder.html) |
+| [domain-security-check](https://github.com/farsecpk/domain-security-check) | Passive check of SPF, DKIM, DMARC, MTA-STS, HTTPS and security headers, with a grade and plain-English fixes. | [FarSec Domain Security Check](https://farsec.com.pk/security-check.html) |
+| [fairrate](https://github.com/farsecpk/fairrate) | Is a money changer's PKR rate for USD, SAR, AED, GBP or EUR fair against the mid-market rate, and how much would you lose? | [FarSec FairRate](https://farsec.com.pk/fair-rate.html) |
+| [document-proof-verifier](https://github.com/farsecpk/document-proof-verifier) | Checks a document's SHA-256 fingerprint against files sealed on the Bitcoin blockchain with OpenTimestamps. The file never leaves the browser. | [FarSec Proof: Document Verifier](https://farsec.com.pk/verify.html) |
 
 ## What we do
 
