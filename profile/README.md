@@ -19,9 +19,9 @@ Website: **[farsec.com.pk](https://farsec.com.pk)**
 
 Security assessments and penetration testing, AI and LLM security testing, managed SOC (Enterprise tier, through our SOC partner), compliance (ISO 27001, data protection), secure software, website and app development, and AI automation.
 
-## New: FarSec SkyGuard (drone flight security)
+## New: FarSec Hudhud (drone flight security)
 
-Defensive review of drone flight logs (MAVLink .tlog, PX4 and ArduPilot) for GPS spoofing, jamming, rogue ground stations, replayed commands and tampered settings. Reads and reports only; never transmits or takes control. [FarSec SkyGuard: drone flight security](https://farsec.com.pk/drone-security-skyguard/)
+Defensive review of drone flight logs (MAVLink .tlog, PX4 and ArduPilot) for GPS spoofing, jamming, rogue ground stations, replayed commands and tampered settings. Named after the hudhud, the scout bird that brought back true news: Hudhud tells you whether your GPS, radio link and settings told the truth. Reads and reports only; never transmits or takes control. Open-core: a free Community edition, with Pro and Enterprise for fleets and governments. [FarSec Hudhud: drone flight security](https://farsec.com.pk/drone-security-hudhud/)
 
 ## Free: PISF 2026 Maturity Check
 
