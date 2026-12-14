@@ -18,6 +18,10 @@ Security assessments and penetration testing, AI and LLM security testing, manag
 
 Defensive review of drone flight logs (MAVLink .tlog, PX4 and ArduPilot) for GPS spoofing, jamming, rogue ground stations, replayed commands and tampered settings. Reads and reports only; never transmits or takes control. [FarSec SkyGuard: drone flight security](https://farsec.com.pk/drone-security-skyguard/)
 
+## Free: PISF 2026 Maturity Check
+
+Score an organization on PKCERT's 8 PISF 2026 maturity parameters and see its tier and its 12, 15 or 18-month implementation timeline. Runs in the browser. [FarSec PISF 2026 Maturity Check](https://farsec.com.pk/pisf-maturity-check.html)
+
 ## Free guides
 
 - [FarSec guide: find and remove the SEO spam links hack](https://farsec.com.pk/guides/website-seo-spam-hack/)
