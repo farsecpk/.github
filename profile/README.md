@@ -14,6 +14,10 @@ Website: **[farsec.com.pk](https://farsec.com.pk)**
 
 Security assessments and penetration testing, AI and LLM security testing, managed SOC (Enterprise tier, through our SOC partner), compliance (ISO 27001, data protection), secure software, website and app development, and AI automation.
 
+## New: FarSec SkyGuard (drone flight security)
+
+Defensive review of drone flight logs (MAVLink .tlog, PX4 and ArduPilot) for GPS spoofing, jamming, rogue ground stations, replayed commands and tampered settings. Reads and reports only; never transmits or takes control. [FarSec SkyGuard: drone flight security](https://farsec.com.pk/drone-security-skyguard/)
+
 ## Free guides
 
 - [FarSec guide: find and remove the SEO spam links hack](https://farsec.com.pk/guides/website-seo-spam-hack/)
