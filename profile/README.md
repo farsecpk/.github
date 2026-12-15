@@ -48,4 +48,8 @@ Discover your internet-facing hosts from Certificate Transparency logs, read eac
 
 Security and PVARA compliance for crypto exchanges, banks and wallets: a transaction firewall, insider and fake-employee detection, 24/7 wallet monitoring, and a free in-browser VASP readiness check. Defensive only — never holds or trades funds. [FarSec Tijori: Digital Asset Shield](https://farsec.com.pk/digital-asset-shield.html)
 
+## New: FarSec Amanat (real-time fraud-signal trust network)
+
+A privacy-first network for banks, wallets and telecom operators to share confirmed fraud signals — mule accounts, scam numbers, hacked numbers, phishing domains — in real time, through one risk-score API. Identifiers are hashed, never stored raw; disputes and delisting keep it fair. Defensive only — it never holds or moves money. [FarSec Amanat](https://farsec.com.pk/amanat.html)
+
 Contact: [Ask FarSec on our website](https://farsec.com.pk/contact.html)
