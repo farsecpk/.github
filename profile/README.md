@@ -19,9 +19,17 @@ Website: **[farsec.com.pk](https://farsec.com.pk)**
 
 Security assessments and penetration testing, AI and LLM security testing, managed SOC (Enterprise tier, through our SOC partner), compliance (ISO 27001, data protection), secure software, website and app development, and AI automation.
 
+## New: FarSec Agent X-Ray (AI agent and MCP security scanner)
+
+Paste an MCP config (Claude, Cursor, VS Code, Windsurf) and see in seconds whether your AI agent leaks secrets, can read your whole drive or has the "lethal trifecta" of private data, untrusted content and outside communication. Runs in your browser. [FarSec Agent X-Ray](https://farsec.com.pk/agent-xray.html)
+
+## Free: FarSec Risk Radar
+
+One score for a whole business: email, website, accounts, data, people and compliance, with a radar chart, the top 5 actions and a PDF report. [FarSec Risk Radar](https://farsec.com.pk/risk-radar.html)
+
 ## New: FarSec Hudhud (drone flight security)
 
-Defensive review of drone flight logs (MAVLink .tlog, PX4 and ArduPilot) for GPS spoofing, jamming, rogue ground stations, replayed commands and tampered settings. Named after the hudhud, the scout bird that brought back true news: Hudhud tells you whether your GPS, radio link and settings told the truth. Reads and reports only; never transmits or takes control. Open-core: a free Community edition, with Pro and Enterprise for fleets and governments. [FarSec Hudhud: drone flight security](https://farsec.com.pk/drone-security-hudhud/)
+Defensive review of drone flight logs (MAVLink .tlog, PX4 and ArduPilot) for GPS spoofing, jamming, rogue ground stations, replayed commands and tampered settings. Named after the hudhud, the scout bird that brought back true news: Hudhud tells you whether your GPS, radio link and settings told the truth. Reads and reports only; never transmits or takes control. Open-core: a free Community edition, with Pro and Enterprise for fleets and governments. [FarSec Hudhud: drone flight security](https://farsec.com.pk/drone-security-hudhud/) · [FarSec free drone security tools](https://farsec.com.pk/drone-security-tools.html)
 
 ## Free: PISF 2026 Maturity Check
 
