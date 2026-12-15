@@ -40,4 +40,12 @@ Score an organization on PKCERT's 8 PISF 2026 maturity parameters and see its ti
 - [FarSec guide: find and remove the SEO spam links hack](https://farsec.com.pk/guides/website-seo-spam-hack/)
 - [FarSec guides library](https://farsec.com.pk/guides/)
 
+## New: FarSec WAR-Room (attack surface monitoring + threat intel)
+
+Discover your internet-facing hosts from Certificate Transparency logs, read each one's HTTPS, certificate and DNS posture from the outside, and get a live exposure index with the top fixes. Passive, outside-in and defensive — it shows your own surface, never a target list. [FarSec WAR-Room](https://farsec.com.pk/war-room.html)
+
+## New: FarSec Tijori (Digital Asset Shield)
+
+Security and PVARA compliance for crypto exchanges, banks and wallets: a transaction firewall, insider and fake-employee detection, 24/7 wallet monitoring, and a free in-browser VASP readiness check. Defensive only — never holds or trades funds. [FarSec Tijori: Digital Asset Shield](https://farsec.com.pk/digital-asset-shield.html)
+
 Contact: [Ask FarSec on our website](https://farsec.com.pk/contact.html)
