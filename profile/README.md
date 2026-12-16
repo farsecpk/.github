@@ -53,3 +53,8 @@ Security and PVARA compliance for crypto exchanges, banks and wallets: a transac
 A privacy-first network for banks, wallets and telecom operators to share confirmed fraud signals — mule accounts, scam numbers, hacked numbers, phishing domains — in real time, through one risk-score API. Identifiers are hashed, never stored raw; disputes and delisting keep it fair. Defensive only — it never holds or moves money. [FarSec Amanat](https://farsec.com.pk/amanat.html)
 
 Contact: [Ask FarSec on our website](https://farsec.com.pk/contact.html)
+
+
+## New: FarSec Paisa Guard (free money-safety app)
+
+Four on-device tools for traders, freelancers and families abroad: check a crypto or payment link, see the liquidation estimate before a leveraged trade, set a rupee rate alert, and seal proof of a payment or delivery. No account, no exchange API keys, no custody. [FarSec Paisa Guard](https://farsec.com.pk/paisa-guard.html)
