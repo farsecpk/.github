@@ -58,3 +58,11 @@ Contact: [Ask FarSec on our website](https://farsec.com.pk/contact.html)
 ## New: FarSec Finshield Trading (free markets, practice trading and money-safety app)
 
 Markets for 100 coins in rupees or dollars, practice spot and futures trading with the liquidation price shown first, a P2P deal desk, savings goals, scam check and proof vault. App lock with on-device AES-256 encryption and an optional end-to-end encrypted backup. No account, no exchange API keys, no custody. [FarSec Finshield Trading](https://farsec.com.pk/paisa-guard.html)
+
+## FarSec first-step guides (free)
+
+Plain steps for the day something goes wrong, taken from each platform's own help pages:
+
+- [FarSec guide: Google Business Profile suspended](https://farsec.com.pk/google-business-profile-suspended-fix/)
+- [FarSec guide: domain stolen or hijacked](https://farsec.com.pk/domain-stolen-recovery/)
+- [FarSec guide: Upwork or Fiverr account hacked](https://farsec.com.pk/freelancer-account-hacked-upwork-fiverr/)
