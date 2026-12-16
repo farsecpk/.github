@@ -55,6 +55,6 @@ A privacy-first network for banks, wallets and telecom operators to share confir
 Contact: [Ask FarSec on our website](https://farsec.com.pk/contact.html)
 
 
-## New: FarSec Paisa Guard (free money-safety app)
+## New: FarSec Finshield Trading (free markets, practice trading and money-safety app)
 
-Four on-device tools for traders, freelancers and families abroad: check a crypto or payment link, see the liquidation estimate before a leveraged trade, set a rupee rate alert, and seal proof of a payment or delivery. No account, no exchange API keys, no custody. [FarSec Paisa Guard](https://farsec.com.pk/paisa-guard.html)
+Markets for 100 coins in rupees or dollars, practice spot and futures trading with the liquidation price shown first, a P2P deal desk, savings goals, scam check and proof vault. App lock with on-device AES-256 encryption and an optional end-to-end encrypted backup. No account, no exchange API keys, no custody. [FarSec Finshield Trading](https://farsec.com.pk/paisa-guard.html)
